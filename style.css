@@ -1,7 +1,7 @@
-@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/inter-Regular.woff") format("woff")}
-@font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/inter-SemiBold.woff") format("woff")}
-@font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/inter-Bold.woff") format("woff")}
-@font-face{font-family:"Inter";font-style:normal;font-weight:800;font-display:swap;src:url("fonts/inter-ExtraBold.woff") format("woff")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url("inter-Regular.woff") format("woff")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url("inter-SemiBold.woff") format("woff")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url("inter-Bold.woff") format("woff")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:800;font-display:swap;src:url("inter-ExtraBold.woff") format("woff")}
 :root{
   --ink:#0a2b34; --muted:#4d6670; --paper:#f5f8fa; --card:#ffffff;
   --line:#d3e0e6; --brand:#014655; --brand-dark:#012f3a; --accent:#ff7a2f;
@@ -83,3 +83,20 @@ footer ul{list-style:none;padding:0;display:flex;gap:1rem;flex-wrap:wrap}
 .social{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
 .social a{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3rem .9rem;font-weight:600;text-decoration:none;background:var(--card)}
 .social a:hover{border-color:var(--brand);color:var(--brand)}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.tool-page{padding-block:2rem}
+.drop{border:2px dashed var(--brand);border-radius:.6rem;background:var(--card);text-align:center;padding:2rem 1rem}
+.drop.over{background:var(--tint)}
+.drop .hint{color:var(--muted);font-size:.9rem}
+.drop .btn{cursor:pointer}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1.2rem}
+.controls label{display:block;font-weight:600;margin-bottom:.3rem}
+.controls select{width:100%;padding:.6rem;border:1px solid var(--line);border-radius:.5rem;font:inherit;background:var(--card)}
+.controls input[type=range]{width:100%;accent-color:var(--brand)}
+.msg{margin-top:1rem;font-weight:700;color:var(--brand-dark)}
+.results{list-style:none;padding:0;margin-top:.8rem;display:grid;gap:.6rem}
+.item{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;background:var(--card);border:1px solid var(--line);border-radius:.4rem;padding:.8rem 1rem}
+.item strong{flex:1 1 200px;overflow-wrap:anywhere}
+.item .info{color:var(--muted);font-size:.95rem}
+.btn.small{margin-top:0;padding:.45rem 1rem;font-size:.95rem}

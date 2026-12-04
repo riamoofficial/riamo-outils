@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compresseur d’image gratuit – Réduire le poids JPG, PNG, WebP | RIAMO Outils</title>
+  <meta name="description" content="Compressez vos images en ligne, gratuitement et sans envoi : réduisez le poids de vos JPG, PNG et WebP directement dans votre navigateur.">
+  <link rel="canonical" href="https://riamooutils.pages.dev/compresseur-image.html">
+  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#014655">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Compresseur d’image gratuit – RIAMO Outils">
+  <meta property="og:url" content="https://riamooutils.pages.dev/compresseur-image.html">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Mes images sont-elles envoyées sur un serveur ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. La compression se fait dans votre navigateur : l’image ne quitte pas votre appareil."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelle qualité choisir ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Entre 70 % et 85 % : le poids baisse fortement et la différence reste difficile à voir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quel format est le plus léger ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "WebP est en général le plus léger. JPEG convient aux photos, PNG aux logos et images avec transparence."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Puis-je compresser plusieurs images à la fois ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, sélectionnez ou déposez plusieurs images : elles sont traitées l’une après l’autre."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="RIAMO Outils, accueil">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#014655"/><path d="M5 31 15 13l6 9 4-6 10 15z" fill="#fff"/><circle cx="29" cy="11" r="3" fill="#ff7a2f"/></svg>
+      RIAMO Outils
+    </a>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html#outils">Outils</a></li>
+        <li><a href="confidentialite.html">Confidentialité</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="page-head"><div class="wrap">
+    <h1>Compresseur d’image</h1>
+    <p>Réduisez le poids de vos photos. Rien n’est envoyé : tout se fait sur votre appareil.</p>
+  </div></div>
+
+  <div class="wrap tool-page">
+    <div class="drop" id="drop">
+      <p><strong>Déposez vos images ici</strong></p>
+      <p class="hint">JPG, PNG, WebP</p>
+      <label class="btn" for="file">Choisir des images</label>
+      <input id="file" class="sr" type="file" accept="image/*" multiple>
+    </div>
+
+    <div class="controls">
+      <div>
+        <label for="quality">Qualité : <output id="qout">80</output> %</label>
+        <input id="quality" type="range" min="30" max="95" value="80">
+      </div>
+      <div>
+        <label for="format">Format de sortie</label>
+        <select id="format">
+          <option value="image/webp">WebP (le plus léger)</option>
+          <option value="image/jpeg">JPEG</option>
+          <option value="image/png">PNG (sans perte)</option>
+        </select>
+      </div>
+      <div>
+        <label for="maxw">Largeur maximale</label>
+        <select id="maxw">
+          <option value="0">Taille d’origine</option>
+          <option value="3000">3000 px</option>
+          <option value="1920">1920 px</option>
+          <option value="1280">1280 px</option>
+          <option value="800">800 px</option>
+        </select>
+      </div>
+    </div>
+
+    <p id="msg" class="msg" role="status" aria-live="polite"></p>
+    <ul id="results" class="results"></ul>
+  </div>
+
+  <section class="faq">
+    <div class="wrap">
+      <h2>Questions fréquentes</h2>
+      <details><summary>Mes images sont-elles envoyées sur un serveur ?</summary><p>Non. La compression se fait dans votre navigateur : l’image ne quitte pas votre appareil.</p></details>
+      <details><summary>Quelle qualité choisir ?</summary><p>Entre 70 % et 85 % : le poids baisse fortement et la différence reste difficile à voir.</p></details>
+      <details><summary>Quel format est le plus léger ?</summary><p>WebP est en général le plus léger. JPEG convient aux photos, PNG aux logos et images avec transparence.</p></details>
+      <details><summary>Puis-je compresser plusieurs images à la fois ?</summary><p>Oui, sélectionnez ou déposez plusieurs images : elles sont traitées l’une après l’autre.</p></details>
+      
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <!-- AFFILIATION : emplacement pour un lien partenaire (banque d’images, logiciel photo…) -->
+      <div class="slot"><b>Emplacement affiliation</b>Logiciel photo ou banque d’images</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p>© 2026 RIAMO Outils</p>
+      <p><a href="mailto:riamooutils@gmail.com">riamooutils@gmail.com</a></p>
+    </div>
+    <ul class="social">
+        <li><a href="https://www.youtube.com/@Riamooutils" target="_blank" rel="noopener noreferrer me">YouTube</a></li>
+        <li><a href="https://www.instagram.com/riamooutils" target="_blank" rel="noopener noreferrer me">Instagram</a></li>
+        <li><a href="https://www.facebook.com/share/19oWZTjTAA/" target="_blank" rel="noopener noreferrer me">Facebook</a></li>
+        <li><a href="https://www.snapchat.com/add/riamooutils" target="_blank" rel="noopener noreferrer me">Snapchat</a></li>
+      </ul>
+    <ul>
+      <li><a href="index.html#outils">Outils</a></li>
+      <li><a href="confidentialite.html">Confidentialité et sécurité</a></li>
+      <li><a href="a-propos.html">À propos</a></li>
+      <li><a href="sitemap.xml">Plan du site</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="compresseur-image.js" defer></script>
+</body>
+</html>
